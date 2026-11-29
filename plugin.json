@@ -1,0 +1,11 @@
+{
+  "name": "Stoker",
+  "author": "StokerHQ",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["library", "launcher"],
+    "description": "Your Stoker library in Steam's Game Mode: sign in, install and play Stoker games from Steam's own library.",
+    "image": "https://opengraph.githubassets.com/1/StokerHQ/decky-plugin"
+  }
+}
